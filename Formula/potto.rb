@@ -1,17 +1,17 @@
-# Homebrew Formula for TseringYuu/homebrew-tap (synced with GitHub Release v0.8.0 SHA256SUMS.txt)
+# Homebrew Formula for TseringYuu/homebrew-tap (synced with GitHub Release v0.9.0 SHA256SUMS.txt)
 class Potto < Formula
   desc "Minimal zero-Node app builder and runtime (macOS, Windows & Web)"
   homepage "https://potto.aiware.store"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/TseringYuu/potto/releases/download/v#{version}/potto-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "8d4b55de81adae80566dcfd1880a236136cf75407be232ef3cb02f4f17c0e8d9"
+      sha256 "3fc5fd8871995ce2b2400fd772f98bde0fedb6379cb5f7c2821f485d995de821"
     else
       url "https://github.com/TseringYuu/potto/releases/download/v#{version}/potto-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "fad8ca67ad8e556d43100b1326c1a2d5fe1da2714e14fbe1d2e5d4367ec9c1c6"
+      sha256 "0d76ed0c04a5c7c970e2d84a9380cd214c1389b3b716564213bbb882e40849a1"
     end
   end
 
